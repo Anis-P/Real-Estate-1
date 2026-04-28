@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EliteState — Premium Real Estate in India</title>
+<meta name="description" content="Discover handpicked luxury villas, apartments, penthouses and offices across India. Curated listings, transparent pricing, white-glove service.">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><span class="brand-mark">E</span> EliteState</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Listings</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="book-visit.html">Book Visit</a>
+    </nav>
+    <a href="book-visit.html" class="btn btn-gold nav-cta">Schedule a Visit</a>
+    <button class="menu-btn" aria-label="Menu">☰</button>
+  </div>
+  <nav class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="listings.html">Listings</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="book-visit.html">Book Visit</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Premium Properties · Across India</span>
+      <h1 style="margin-top:1rem">Find a Home That <span class="italic">Feels Like You</span>.</h1>
+      <p class="lead">Hand-picked villas, sky-touching penthouses, and serene apartments — vetted for quality, location and lifestyle by our specialists.</p>
+      <div class="hero-cta">
+        <a href="listings.html" class="btn btn-primary">Explore Listings →</a>
+        <a href="book-visit.html" class="btn btn-ghost">Schedule a Visit</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>1,250+</strong><span>Verified properties</span></div>
+        <div class="stat"><strong>32</strong><span>Cities covered</span></div>
+        <div class="stat"><strong>4.9★</strong><span>Average client rating</span></div>
+      </div>
+    </div>
+    <div class="hero-img reveal">
+      <img src="./images/hero-villa.jpg" alt="Luxury hero villa">
+      <div class="hero-badge"><span class="dot"></span> 12 new villas this week</div>
+    </div>
+  </div>
+</section>
+
+<!-- Search bar -->
+<div class="container">
+  <form class="search-bar" action="listings.html" method="get">
+    <div class="field"><label>Location</label><input name="q" placeholder="City, locality or project"></div>
+    <div class="field"><label>Type</label>
+      <select name="type">
+        <option value="">All types</option>
+        <option>Villa</option><option>Apartment</option><option>Penthouse</option><option>Office</option><option>Townhouse</option>
+      </select>
+    </div>
+    <div class="field"><label>Bedrooms</label>
+      <select name="bhk"><option value="">Any</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+    </div>
+    <button class="btn btn-gold" type="submit">🔍 Search</button>
+  </form>
+</div>
+
+<!-- Categories -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Browse by Category</span>
+        <h2>Find the right space for the next chapter</h2>
+        <p>From beachfront villas to sky-high penthouses — explore curated collections that match your lifestyle.</p>
+      </div>
+    </div>
+    <div class="cats">
+      <a class="cat reveal" href="listings.html?type=Villa"><div class="ico">🏡</div><h3>Villas</h3><span>120+ listings</span></a>
+      <a class="cat reveal" href="listings.html?type=Apartment"><div class="ico">🏙️</div><h3>Apartments</h3><span>340+ listings</span></a>
+      <a class="cat reveal" href="listings.html?type=Penthouse"><div class="ico">🌆</div><h3>Penthouses</h3><span>45+ listings</span></a>
+      <a class="cat reveal" href="listings.html?type=Office"><div class="ico">🏢</div><h3>Offices</h3><span>80+ listings</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Featured -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Hand-Picked Selection</span>
+        <h2>Featured Properties</h2>
+        <p>Spaces our specialists are personally excited about this month.</p>
+      </div>
+      <a href="listings.html" class="btn btn-ghost">View all listings →</a>
+    </div>
+    <div class="grid grid-3" id="featured-grid"></div>
+  </div>
+</section>
+
+<!-- Process -->
+<section style="background:linear-gradient(180deg,var(--bg),var(--cream))">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">How it works</span>
+        <h2>A simple, premium experience</h2>
+        <p>From discovery to keys in hand — three calm, well-paced steps with a dedicated specialist by your side.</p>
+      </div>
+    </div>
+    <div class="process">
+      <div class="step reveal"><div class="num">01</div><h3>Discover</h3><p>Browse curated listings or share your brief — we'll shortlist homes matching your taste, budget and timeline.</p></div>
+      <div class="step reveal"><div class="num">02</div><h3>Visit</h3><p>Book private viewings at your convenience. We'll arrange transport and walk you through every detail.</p></div>
+      <div class="step reveal"><div class="num">03</div><h3>Move In</h3><p>Negotiation, paperwork and handover — we handle the heavy lifting so you can focus on settling in.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">What clients say</span>
+        <h2>Loved by 4,200+ families & investors</h2>
+        <p>We're rated 4.9★ across Google, MagicBricks and 99acres — but the kind words below mean more.</p>
+      </div>
+    </div>
+    <div class="tgrid">
+      <div class="tcard reveal"><div class="stars">★★★★★</div><p>"EliteState found us a dream villa in Whitefield within two weekends. Their concierge service is on another level — paperwork, painting touch-ups, even helping us pick a sofa."</p><div class="who"><div class="avatar">P</div><div><strong>Priya Mehta</strong><span>Bangalore · Buyer</span></div></div></div>
+      <div class="tcard reveal"><div class="stars">★★★★★</div><p>"The team understood exactly the kind of light-filled apartment my wife and I wanted. Honest pricing, zero pushy sales tactics."</p><div class="who"><div class="avatar">A</div><div><strong>Arjun &amp; Neha</strong><span>Mumbai · Buyers</span></div></div></div>
+      <div class="tcard reveal"><div class="stars">★★★★★</div><p>"As an NRI, I was anxious about buying remotely. EliteState handled video tours, due diligence and registration without a hiccup."</p><div class="who"><div class="avatar">S</div><div><strong>Sameer Khanna</strong><span>Dubai → Gurgaon</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--gold)">Ready when you are</span>
+        <h2>Let's find the home you've been picturing.</h2>
+        <p>Book a free 30-minute call with a senior specialist. We'll map your needs and shortlist 5 homes by tomorrow.</p>
+      </div>
+      <div class="actions">
+        <a href="book-visit.html" class="btn btn-gold">Book a Visit</a>
+        <a href="contact.html" class="btn btn-ghost" style="background:transparent;border-color:rgba(255,255,255,.25);color:#fff">Talk to Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="grid grid-4">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark">E</span> EliteState</a>
+        <p style="margin-top:1rem;font-size:.92rem;max-width:320px">India's premium curated marketplace for villas, apartments, penthouses and offices. Quality, transparency, taste.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◐</a>
+          <a href="#" aria-label="Twitter">x</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="listings.html?type=Villa">Villas</a>
+        <a href="listings.html?type=Apartment">Apartments</a>
+        <a href="listings.html?type=Penthouse">Penthouses</a>
+        <a href="listings.html?type=Office">Offices</a>
+        <a href="listings.html">All Listings</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="book-visit.html">Book a Visit</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <p style="font-size:.92rem">14, Marine Drive,<br>Mumbai, 400020</p>
+        <p style="font-size:.92rem;margin-top:.5rem">📞 +91 98765 43210<br>✉ hello@elitestate.in</p>
+      </div>
+    </div>
+    <div class="copy">© <span data-year></span> EliteState. All rights reserved. · Build &amp; Develop by <b>Besto Solutions</b></div>
+  </div>
+</footer>
+
+<script src="./js/data.js"></script>
+<script src="./js/main.js"></script>
+<script>
+  // Render featured properties on home
+  document.addEventListener("DOMContentLoaded",()=>{
+    const f=document.getElementById("featured-grid");
+    if(f) f.innerHTML=PROPERTIES.filter(p=>p.featured).map(propertyCard).join("");
+  });
+</script>
+</body>
+</html>

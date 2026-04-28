@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Property Listings — EliteState</title>
+<meta name="description" content="Browse 12+ premium properties across India. Filter by type, city, bedrooms and price.">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand"><span class="brand-mark">E</span> EliteState</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="listings.html">Listings</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="book-visit.html">Book Visit</a>
+    </nav>
+    <a href="book-visit.html" class="btn btn-gold nav-cta">Schedule a Visit</a>
+    <button class="menu-btn" aria-label="Menu">☰</button>
+  </div>
+  <nav class="mobile-menu">
+    <a href="index.html">Home</a><a href="listings.html">Listings</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="book-visit.html">Book Visit</a>
+  </nav>
+</header>
+
+<section class="page-head">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a> · Listings</div>
+    <span class="eyebrow">Curated for You</span>
+    <h1 style="margin-top:.6rem">All Properties</h1>
+    <p>Filter by type, city, bedrooms and more to discover homes that match your taste and budget.</p>
+  </div>
+</section>
+
+<section style="padding:3rem 0">
+  <div class="container">
+    <div class="filters reveal">
+      <div class="f"><label>Search</label><input id="f-search" placeholder="Title, locality or city"></div>
+      <div class="f"><label>Type</label>
+        <select id="f-type">
+          <option value="">All types</option>
+          <option>Villa</option><option>Apartment</option><option>Penthouse</option><option>Office</option><option>Townhouse</option>
+        </select>
+      </div>
+      <div class="f"><label>City</label><select id="f-city"><option value="">All cities</option></select></div>
+      <div class="f"><label>Min Bedrooms</label>
+        <select id="f-bhk"><option value="">Any</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+      <div class="f"><label>Sort</label>
+        <select id="f-sort">
+          <option value="">Featured</option>
+          <option value="price-asc">Price ↑</option>
+          <option value="price-desc">Price ↓</option>
+          <option value="rating">Top rated</option>
+          <option value="area">Largest area</option>
+        </select>
+      </div>
+      <button id="f-reset" class="btn btn-ghost" type="button" style="align-self:end">Reset</button>
+    </div>
+
+    <div class="results-info"><span><b id="results-count">0</b> properties found</span><span class="muted">Updated daily</span></div>
+
+    <div class="grid grid-3" id="listings-grid"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="grid grid-4">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark">E</span> EliteState</a>
+        <p style="margin-top:1rem;font-size:.92rem;max-width:320px">India's premium curated marketplace for homes & offices.</p>
+        <div class="socials"><a href="#">f</a><a href="#">◐</a><a href="#">x</a><a href="#">in</a></div>
+      </div>
+      <div><h4>Explore</h4><a href="listings.html?type=Villa">Villas</a><a href="listings.html?type=Apartment">Apartments</a><a href="listings.html?type=Penthouse">Penthouses</a><a href="listings.html?type=Office">Offices</a></div>
+      <div><h4>Company</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="book-visit.html">Book a Visit</a></div>
+      <div><h4>Get in touch</h4><p style="font-size:.92rem">14, Marine Drive, Mumbai, 400020<br>📞 +91 98765 43210<br>✉ hello@elitestate.in</p></div>
+    </div>
+    <div class="copy">© <span data-year></span> EliteState. All rights reserved. · Build &amp; Develop by <b>Besto Solutions</b></div>
+  </div>
+</footer>
+
+<script src="./js/data.js"></script>
+<script src="./js/main.js"></script>
+<script src="./js/listings.js"></script>
+</body>
+</html>
